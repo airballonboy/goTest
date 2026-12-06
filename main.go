@@ -9,4 +9,5 @@ func main() {
 
 	fmt.Println("pi = ", pi, ", radius = ", radius, ", area = ", area)
 
+	// hello, there!
 }
